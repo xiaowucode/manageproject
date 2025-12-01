@@ -16,3 +16,7 @@
 ## pageage.json配置"start": "nodemoe ./src/main.js"
 
 ## 创建gitignore文件
+
+## 执行git init // git add . // git commit -m ''
+
+## 上传github远程仓库

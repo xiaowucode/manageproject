@@ -20,3 +20,21 @@
 ## 执行git init // git add . // git commit -m ''
 
 ## 上传github远程仓库
+
+## 创建database.js 连接数据库
+
+## 创建router
+    user.js
+
+## 创建controller
+
+## 创建middleware
+
+## 创建error.js
+
+## 创建utils
+
+## 创建service
+
+## 创建md5-password.js
+
